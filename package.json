@@ -1,0 +1,33 @@
+{
+  "name": "mini-message-board",
+  "version": "1.0.0",
+  "description": "My implementation of Project: Mini Message Board from TheOdinProject",
+  "homepage": "https://github.com/climaxmba/mini-message-board#readme",
+  "bugs": {
+    "url": "https://github.com/climaxmba/mini-message-board/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/climaxmba/mini-message-board.git"
+  },
+  "license": "ISC",
+  "author": "Climax Mba",
+  "type": "module",
+  "main": "app.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/app.ts",
+    "build": "tsc",
+    "start": "node dist/app.js"
+  },
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}
