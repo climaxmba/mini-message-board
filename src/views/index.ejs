@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %>
+    </title>
+</head>
+<body>
+    <h1>Home Page</h1>
+    <p>Hello from Mini Message Board</p>
+    <h2>Messages</h2>
+    <% for (let i = 0; i < messages.length; i++) { %>
+        <div>
+            <h3><%= messages[i].user %></h3>
+            <p><%= messages[i].text %></p>
+            <span><%= messages[i].added %></span><a href="messages/<%= i %>">Open</a>
+        </div>
+    <% } %>
+</body>
+</html>
