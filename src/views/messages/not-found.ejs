@@ -1,12 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Message not found!</title>
-</head>
-<body>
-    <h1>Error 404: Message not found</h1>
-    <a href="/">Back to homepage</a>
+<%- include("../base-head", { title: "Message Not Found | Mini Message Board" }) %>
+<body class="font-mono bg-[#f4f4f0] text-black min-h-screen flex items-center justify-center p-4 selection:bg-black selection:text-white">
+    <main class="w-full max-w-lg">
+        <div class="border-2 border-black bg-white p-8 sm:p-12 shadow-[8px_8px_0px_0px_#000000] rounded-none text-center">
+            <div class="inline-block bg-black text-white text-xs font-bold uppercase tracking-widest px-3 py-1 mb-4">
+                ERROR CODE 404
+            </div>
+            
+            <h1 class="text-6xl sm:text-7xl font-black uppercase tracking-tight text-black mb-2">
+                404
+            </h1>
+            
+            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-black mb-4">
+                Message Not Found
+            </h2>
+            
+            <p class="text-sm sm:text-base text-neutral-600 font-bold mb-8 leading-relaxed uppercase">
+                The requested dispatch index does not exist in this registry or has expired.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="/" class="w-full sm:w-auto rounded-none bg-black text-white px-6 py-3 font-bold uppercase tracking-wider text-xs sm:text-sm border-2 border-black hover:bg-white hover:text-black transition-all shadow-[4px_4px_0px_0px_#000000] hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_0px_#000000] active:translate-x-1 active:translate-y-1 active:shadow-none text-center">
+                    ← BACK TO HOMEPAGE
+                </a>
+                <a href="/new" class="w-full sm:w-auto rounded-none bg-white text-black px-6 py-3 font-bold uppercase tracking-wider text-xs sm:text-sm border-2 border-black hover:bg-black hover:text-white transition-all shadow-[4px_4px_0px_0px_#000000] hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_0px_#000000] active:translate-x-1 active:translate-y-1 active:shadow-none text-center">
+                    + NEW MESSAGE
+                </a>
+            </div>
+        </div>
+        
+        <%- include("../footer") %>
+    </main>
 </body>
 </html>
